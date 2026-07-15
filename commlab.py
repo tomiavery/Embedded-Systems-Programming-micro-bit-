@@ -205,7 +205,7 @@ def send_acknowledgement(state):
     radio.send_bytes(msg)
     # Return state to hub idle after acknowledgement sent
     state = 'hub_idle'
-return state
+    return state
 
 def main():
     '''
